@@ -1,1 +1,0 @@
-AWS ec2 node got iam role, if hop limit larger than 2, the container running on this node 
